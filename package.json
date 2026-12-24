@@ -1,0 +1,90 @@
+{
+  "name": "js-ultimate-snippets",
+  "description": "A collection of snippets that cover JavaScript, TypeScript, and NodeJS for Visual Studio Code 🚀🚀🚀",
+  "version": "0.0.3",
+  "type": "module",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true})\" && tsx src/index.ts",
+    "vscode:prepublish": "npm run build",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "displayName": "ultimate snippets for JavaScript, TypeScript, and NodeJS 👹",
+  "publisher": "EstevamSouza",
+  "icon": "images/hyper-js.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.40.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "snippet",
+    "snippets",
+    "javascript",
+    "typescript",
+    "point-free",
+    "pointfree",
+    "point free"
+  ],
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "homepage": "https://github.com/estevam5s/js-ultimate-snippets#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "bugs": {
+    "url": "https://github.com/estevam5s/js-ultimate-snippets/issues"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./dist/javascript.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./dist/javascript.json"
+      },
+      {
+        "language": "typescript",
+        "path": "./dist/typescript.json"
+      },
+      {
+        "language": "typescriptreact",
+        "path": "./dist/typescript.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/js-ultimate-snippets.git"
+  },
+  "devDependencies": {
+    "@types/node": "^16.0.0",
+    "col-config": "^1.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^4.7.3"
+  }
+}
